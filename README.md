@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://moe-counter.glitch.me/get/@:Uximy?theme=rule34" alt=":Uximy" />
+  <img src="https://count.getloli.com/get/@:Uximy?theme=rule34" alt=":Uximy" />
 </p>
 
 <h2 align="center">Статистика моего GitHub профиля</h2>
